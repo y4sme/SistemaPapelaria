@@ -44,9 +44,11 @@ No Visual Studio, pressione F5 (ou clique em Iniciar) para compilar e executar a
 
 Na tela de login, utilize um dos usuários cadastrados na massa de teste inicial:
 
-Administrador: login admin | senha 123456p
+Administrador: login admin | senha 123456
 
 Atendente: login caixa1 | senha 123456
+
+## Screenshots do Sistema
 
 ### Tela de Login
 <img width="526" height="369" alt="LoginUsuario" src="https://github.com/user-attachments/assets/efccaacc-4a4c-4143-ad86-3d315b04d7f8" />

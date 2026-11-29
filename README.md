@@ -30,14 +30,14 @@ O banco de dados **`papelaria_db`** é composto por 14 tabelas relacionais estru
    ```bash
    git clone https://github.com/y4sme/SistemaPapelaria.git
 
-##Passo a Passo para Criação do Banco
+## Passo a Passo para Criação do Banco
 Abra o MySQL Workbench (ou cliente MySQL) e conecte-se ao servidor MySQL.
 
 Abra o arquivo Database/script_papelaria.sql (ajuste o caminho caso tenha salvo em outra pasta).
 
 Execute o script completo para criar o banco papelaria_db, as 14 tabelas, os relacionamentos e os dados iniciais de demonstração.
 
-##Passo a Passo para Execução
+## Passo a Passo para Execução
 Com o serviço do MySQL ativo e o banco papelaria_db criado, abra o arquivo de conexão do projeto no Visual Studio e confira se server, port (ex.: 3306 ou 3308), database (papelaria_db), uid e pwd correspondem ao seu ambiente local.
 
 No Visual Studio, pressione F5 (ou clique em Iniciar) para compilar e executar a aplicação WinForms.
@@ -69,7 +69,7 @@ Atendente: login caixa1 | senha 123456
 ### CRUD Usuários
 <img width="867" height="570" alt="CRUDUsuários" src="https://github.com/user-attachments/assets/95305228-6169-43fc-b8e9-3f34897c12d2" />
 
-### Controle Estoque
+### Controle de Estoque
 <img width="973" height="624" alt="ControleEstoque" src="https://github.com/user-attachments/assets/428d1976-660e-49a5-83cd-b40abfde2a4e" />
 
 ### Registro de Vendas

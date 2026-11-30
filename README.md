@@ -25,28 +25,59 @@ O banco de dados **`papelaria_db`** é composto por 14 tabelas relacionais estru
 - **Vendas e promoções:** `vendas`, `itens_venda`, `promocoes`, `promocao_produto`
 
 ## Passo a Passo para Instalação
-1. Certifique-se de ter o **Visual Studio** (com suporte a **.NET Framework Windows Forms**), o **MySQL Server** e o **MySQL Workbench** instalados na máquina.
-2. Clone ou baixe este repositório público:
-   ```bash
-   git clone https://github.com/y4sme/SistemaPapelaria.git
 
-## Passo a Passo para Criação do Banco
-Abra o MySQL Workbench (ou cliente MySQL) e conecte-se ao servidor MySQL.
+### 1. Pré-requisitos
 
-Abra o arquivo Database/script_papelaria.sql (ajuste o caminho caso tenha salvo em outra pasta).
+Antes de iniciar, certifique-se de ter os seguintes programas instalados:
 
-Execute o script completo para criar o banco papelaria_db, as 14 tabelas, os relacionamentos e os dados iniciais de demonstração.
+- **Visual Studio:** com suporte ao desenvolvimento de aplicações Windows Forms utilizando .NET Framework.
+- **MySQL Server:** responsável pelo gerenciamento do banco de dados.
+- **MySQL Workbench:** utilizado para acessar e executar scripts no banco de dados.
+
+### 2. Baixar o projeto
+
+1. Acesse o repositório do projeto no GitHub: https://github.com/y4sme/SistemaPapelaria
+2. Clique no botão verde **Code**.
+3. Selecione a opção **Download ZIP**.
+4. Após o download, extraia o conteúdo do arquivo para uma pasta de sua preferência.
+
+Não é necessário ter o Git instalado para realizar o download.
+
+## Passo a Passo para Criação do Banco de Dados
+
+1. Abra o **MySQL Workbench**.
+2. Conecte-se ao servidor MySQL local.
+3. Na pasta do projeto extraído, localize a pasta que contém o script SQL.
+4. Abra o arquivo `script_papelaria.sql`.
+5. Execute o script completo para criar o banco de dados `papelaria_db`, incluindo suas 14 tabelas, relacionamentos e dados iniciais de demonstração.
 
 ## Passo a Passo para Execução
-Com o serviço do MySQL ativo e o banco papelaria_db criado, abra o arquivo de conexão do projeto no Visual Studio e confira se server, port (ex.: 3306 ou 3308), database (papelaria_db), uid e pwd correspondem ao seu ambiente local.
 
-No Visual Studio, pressione F5 (ou clique em Iniciar) para compilar e executar a aplicação WinForms.
+### 1. Configurar a conexão com o banco de dados
 
-Na tela de login, utilize um dos usuários cadastrados na massa de teste inicial:
+1. Abra a pasta do projeto no Visual Studio.
+2. Localize o arquivo responsável pela conexão com o MySQL.
+3. Confira as informações de conexão:
+   - **Server:** endereço do servidor MySQL.
+   - **Port:** porta utilizada pelo MySQL (geralmente 3306).
+   - **Database:** `papelaria_db`.
+   - **UID:** usuário do banco de dados.
+   - **PWD:** senha do usuário.
+4. Caso necessário, ajuste essas informações conforme a configuração do seu ambiente.
 
-Administrador: login admin | senha 123456
+### 2. Executar a aplicação
 
-Atendente: login caixa1 | senha 123456
+1. Abra o arquivo da solução (`.sln` ou `.slnx`) no Visual Studio.
+2. Aguarde o carregamento do projeto.
+3. Certifique-se de que o serviço do MySQL esteja iniciado.
+4. Pressione **F5** ou clique em **Iniciar** para compilar e executar a aplicação Windows Forms.
+
+### 3. Usuários para acesso
+
+Após a abertura da tela de login, utilize uma das contas cadastradas nos dados iniciais de demonstração:
+
+- **Administrador:** login `admin` | senha `123456`
+- **Atendente:** login `caixa1` | senha `123456`
 
 ## Screenshots do Sistema
 

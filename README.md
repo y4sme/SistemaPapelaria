@@ -24,6 +24,8 @@ O banco de dados **`papelaria_db`** é composto por 14 tabelas relacionais estru
 - **Estoque e compras:** `estoque`, `movimentacoes_estoque`, `pedidos_compra`, `itens_pedido_compra`, `fornecedor_produto`
 - **Vendas e promoções:** `vendas`, `itens_venda`, `promocoes`, `promocao_produto`
 
+**A documentação da modelagem do banco de dados, incluindo o diagrama e sua estrutura, está disponível na pasta Documentacao do repositório.**
+
 ## Passo a Passo para Instalação
 
 ### 1. Pré-requisitos
